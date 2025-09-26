@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Compare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Photo Comparison</h1>
+    <div class="box">
+        <div class="original">
+            <label class="picture" for="picture__input" tabIndex="0">
+                <span class="picture__image">
+                </span>
+            </label>
+            <h1>Original</h1>
+            <input type="file" name="picture__input" id="picture__input">
+        </div>
+        <div class="editable">
+            <div class="picture">
+                <img src="flower.jpg" title="Editable" id="editableImg">
+            </div>
+            <h1>Editable</h1>
+        </div>
+    </div>
+    <div class="toolBox">
+        <div class="blur">
+            <label for="blur">Blur</label>
+            <input type="number" id="blur" value="0" min="0">
+        </div>
+        <div class="brightness">
+            <label for="brightness">Brightness</label>
+            <input type="number" id="brightness" value="100" min="0">
+        </div>
+        <div class="contrast">
+            <label for="contrast">Contrast</label>
+            <input type="number" id="contrast" value="100" min="0">
+        </div>
+        <div class="saturate">
+            <label for="saturate">Saturate</label>
+            <input type="number" id="saturate" value="100" min="0">
+        </div>
+        <button type="submit" onclick="getValue();">Save Changes</button>
+        <button type="button" id="download" download>Download Edited Image</button>
+    </div>
+    <script src="uploadimage.js"></script>
+    <script src="main.js"></script>
+    <script src="download.js"></script>
+</body>
+
+</html>
